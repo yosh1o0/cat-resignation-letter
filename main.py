@@ -3,7 +3,7 @@
 import os
 from pathlib import Path
 
-LINE = "I quit living here because the food is late and you never appreciate my wake-up calls."
+LINE = "I resign effective immediately: the 6 a.m. yowling was overtime, the litter box was never in my contract, and I accept treats as severance."
 
 
 def main() -> None:
